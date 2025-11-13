@@ -1,0 +1,233 @@
+-------------------------------
+untie
+-------------------------------
+INTER
+-------------------------------
+ANGER
+-------------------------------
+ABLER
+-------------------------------
+AFTER
+-------------------------------
+AFORE
+-------------------------------
+ACUTE
+-------------------------------
+Looking at the pattern, I need to find a word where there's one lie in the feedback [2, 1, 0, 1, 2] for ACUTE.
+
+From the prior guesses, I can see:
+- Position 1: A is consistently GREEN (2)
+- Position 5: E is consistently GREEN (2)
+- The pattern suggests C in position 2 is YELLOW (1), T in position 4 is YELLOW (1), and U in position 3 is GRAY (0)
+
+Since one feedback is a lie, and given all previous words end in E with A at the start, the most likely scenario is that the true word has:
+- A at position 1
+- E at position 5
+- Contains C and T somewhere (but not where shown in ACUTE)
+
+Looking at previous guesses that all gave the same feedback pattern, the word should be:
+
+ATTE
+Looking at the pattern, I need to find a word where there's one lie in the feedback [2, 1, 0, 1, 2] for ACUTE.
+
+From the prior guesses, I can see:
+- Position 1: A is consistently GREEN (2)
+- Position 5: E is consistently GREEN (2)
+- The pattern suggests C in position 2 is YELLOW (1), T in position 4 is YELLOW (1), and U in position 3 is GRAY (0)
+
+Since one feedback is a lie, and given all previous words end in E with A at the start, the most likely scenario is that the true word has:
+- A at position 1
+- E at position 5
+- Contains C and T somewhere (but not where shown in ACUTE)
+
+Looking at previous guesses that all gave the same feedback pattern, the word should be:
+
+ATTE is not a valid guess
+-------------------------------
+ADZE
+ADZE is not a valid guess
+-------------------------------
+ARISE
+-------------------------------
+AROSE
+-------------------------------
+ABYSS
+-------------------------------
+ABIDE
+-------------------------------
+AMPLE
+-------------------------------
+APPLE
+-------------------------------
+ADULT
+-------------------------------
+ABLES
+-------------------------------
+ABETS
+-------------------------------
+ABLER
+-------------------------------
+ANGER
+-------------------------------
+obese
+-------------------------------
+OBOLE
+-------------------------------
+ABOVE
+-------------------------------
+OBEYS
+-------------------------------
+OBEAH
+-------------------------------
+OBITS
+-------------------------------
+OMITS
+-------------------------------
+OMENS
+-------------------------------
+OMENS
+-------------------------------
+folks
+-------------------------------
+moult
+-------------------------------
+BOUND
+-------------------------------
+POUND
+-------------------------------
+COUPS
+-------------------------------
+POUCH
+-------------------------------
+ERUPT
+-------------------------------
+TRULY
+-------------------------------
+LOUSY
+-------------------------------
+SOAPY
+-------------------------------
+SOUPY
+-------------------------------
+LUMPY
+-------------------------------
+WIMPY
+-------------------------------
+CAMPY
+-------------------------------
+GAPPY
+-------------------------------
+HAPPY
+-------------------------------
+DUMPY
+-------------------------------
+DOPEY
+-------------------------------
+HULAS
+-------------------------------
+LUNAS
+-------------------------------
+LUNAR
+-------------------------------
+LORNA
+LORNA is not a valid guess
+-------------------------------
+LINER
+-------------------------------
+RUANA
+-------------------------------
+JUDAS
+-------------------------------
+TUNAS
+-------------------------------
+DURAS
+-------------------------------
+PUMAS
+-------------------------------
+TORIE
+TORIE is not a valid guess
+-------------------------------
+WORRY
+-------------------------------
+WORDY
+-------------------------------
+FORKY
+-------------------------------
+WORMY
+-------------------------------
+WORTH
+-------------------------------
+WORLD
+-------------------------------
+
+
+WORM
+
+
+WORM is not a valid guess
+-------------------------------
+WORMS
+-------------------------------
+WORMS
+-------------------------------
+WORKS
+-------------------------------
+WHIPS
+-------------------------------
+SHIPT
+SHIPT is not a valid guess
+-------------------------------
+SHIPT
+SHIPT is not a valid guess
+-------------------------------
+SHIPS
+-------------------------------
+THINS
+-------------------------------
+RHINO
+-------------------------------
+SHIMS
+-------------------------------
+CHITS
+-------------------------------
+WHIRL
+-------------------------------
+GRIPS
+-------------------------------
+SHIVS
+-------------------------------
+FOILS
+-------------------------------
+FRILL
+-------------------------------
+FIZZY
+-------------------------------
+FILLY
+-------------------------------
+FINAL
+-------------------------------
+FRAIL
+-------------------------------
+FIELD
+-------------------------------
+FJELD
+-------------------------------
+SHELF
+-------------------------------
+ABBOT
+-------------------------------
+ABASE
+-------------------------------
+ABBOT
+-------------------------------
+ABAFT
+-------------------------------
+OBESE
+-------------------------------
+ABODE
+-------------------------------
+ADORE
+-------------------------------
+ABACK
+-------------------------------
+EBONY

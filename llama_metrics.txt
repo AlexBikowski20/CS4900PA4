@@ -1,0 +1,7 @@
+
+Win Rate: 0.001
+Moves per win: 4
+Time: 0.071 
+LLM calls per guess: 1.2
+Valid to Invalid: 8994 : 1881 
+Average size: 409.07
